@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#180d13">
+  <title>Eric ❤️ Wanjis | Our Forever Love Story</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="background-photo" aria-hidden="true"></div>
+  <div class="background-shade" aria-hidden="true"></div>
+  <div class="floating-hearts" aria-hidden="true" id="floatingHearts"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home">E <span>♥</span> W</a>
+    <nav aria-label="Main navigation">
+      <a href="#countdowns">Our Dates</a>
+      <a href="#songs">Our Songs</a>
+      <a href="#story">Our Story</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <p class="eyebrow">A LOVE STORY WRITTEN IN THE STARS</p>
+      <h1>ERIC <span>♥</span> WANJIS</h1>
+      <p class="hero-subtitle">Our Forever Love Story</p>
+      <p class="hero-copy">Two hearts, one journey, and a lifetime of choosing each other.</p>
+      <a class="primary-button" href="#countdowns">COUNT DOWN WITH US <span>↓</span></a>
+      <div class="scroll-note">SCROLL TO CELEBRATE OUR LOVE</div>
+    </section>
+
+    <section class="section intro-panel">
+      <p class="eyebrow">JUST YOU AND ME</p>
+      <h2>Every moment with you is a memory I want to keep.</h2>
+      <p>This little corner of the internet is for our birthdays, our monthly milestones, the day we say “I do,” and all the beautiful moments in between.</p>
+    </section>
+
+    <section class="section" id="countdowns">
+      <div class="section-heading">
+        <p class="eyebrow">THE DATES THAT MAKE US SMILE</p>
+        <h2>Our Special Countdowns</h2>
+        <p>Every counter updates automatically.</p>
+      </div>
+
+      <div class="countdown-grid">
+        <article class="date-card">
+          <div class="date-icon">🎂</div>
+          <p class="card-kicker">HIS SPECIAL DAY</p>
+          <h3>Eric's Birthday</h3>
+          <p class="date-label">4 June • Every year</p>
+          <div class="timer" id="ericTimer" aria-live="polite">
+            <div><strong>--</strong><span>Days</span></div>
+            <div><strong>--</strong><span>Hours</span></div>
+            <div><strong>--</strong><span>Minutes</span></div>
+            <div><strong>--</strong><span>Seconds</span></div>
+          </div>
+          <p class="timer-message" id="ericMessage">Counting down to your day.</p>
+        </article>
+
+        <article class="date-card">
+          <div class="date-icon">🌹</div>
+          <p class="card-kicker">HER SPECIAL DAY</p>
+          <h3>Wanjis' Birthday</h3>
+          <p class="date-label">24 July • Every year</p>
+          <div class="timer" id="wanjisTimer" aria-live="polite">
+            <div><strong>--</strong><span>Days</span></div>
+            <div><strong>--</strong><span>Hours</span></div>
+            <div><strong>--</strong><span>Minutes</span></div>
+            <div><strong>--</strong><span>Seconds</span></div>
+          </div>
+          <p class="timer-message" id="wanjisMessage">Counting down to your day.</p>
+        </article>
+
+        <article class="date-card">
+          <div class="date-icon">💞</div>
+          <p class="card-kicker">OUR LITTLE CELEBRATION</p>
+          <h3>Monthly Anniversary</h3>
+          <p class="date-label">Every 27th of the month</p>
+          <div class="timer" id="monthlyTimer" aria-live="polite">
+            <div><strong>--</strong><span>Days</span></div>
+            <div><strong>--</strong><span>Hours</span></div>
+            <div><strong>--</strong><span>Minutes</span></div>
+            <div><strong>--</strong><span>Seconds</span></div>
+          </div>
+          <p class="months-together" id="monthsTogether">Our love keeps growing.</p>
+          <p class="timer-message" id="monthlyMessage">Until our next 27th.</p>
+        </article>
+
+        <article class="date-card wedding-card">
+          <div class="date-icon">💍</div>
+          <p class="card-kicker">THE DAY WE SAY “I DO”</p>
+          <h3>Our Wedding</h3>
+          <p class="date-label">23 December 2030</p>
+          <div class="timer" id="weddingTimer" aria-live="polite">
+            <div><strong>--</strong><span>Days</span></div>
+            <div><strong>--</strong><span>Hours</span></div>
+            <div><strong>--</strong><span>Minutes</span></div>
+            <div><strong>--</strong><span>Seconds</span></div>
+          </div>
+          <p class="timer-message" id="weddingMessage">Four years closer to forever.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section song-section" id="songs">
+      <div class="section-heading">
+        <p class="eyebrow">THE SOUNDTRACK OF US</p>
+        <h2>Our Special Songs</h2>
+        <p>Your two uploaded songs are ready to play directly on this page.</p>
+      </div>
+
+      <div class="song-grid">
+        <article class="song-card">
+          <div class="song-symbol">♪</div>
+          <p class="card-kicker">OUR LOVE SONG</p>
+          <h3>You're Still the One</h3>
+          <p class="song-artist">Shania Twain</p>
+          <audio controls preload="none">
+            <source src="music/still-the-one-i-run-to.mp3" type="audio/mpeg">
+            Your browser does not support audio playback.
+          </audio>
+          <a class="song-link" href="https://www.youtube.com/results?search_query=Shania+Twain+Still+the+One+I+Run+To" target="_blank" rel="noopener">Find the song on YouTube ↗</a>
+        </article>
+
+        <article class="song-card">
+          <div class="song-symbol">♫</div>
+          <p class="card-kicker">OUR WEDDING SONG</p>
+          <h3>Sweetie Sweetie</h3>
+          <p class="song-artist">Zabron Singers</p>
+          <audio controls preload="none">
+            <source src="music/sweetie-sweetie.mp3" type="audio/mpeg">
+            Your browser does not support audio playback.
+          </audio>
+          <a class="song-link" href="https://www.youtube.com/results?search_query=Zabron+Singers+Sweetie+Sweetie" target="_blank" rel="noopener">Find the song on YouTube ↗</a>
+        </article>
+      </div>
+      <p class="music-note">Both MP3 songs are included in this website. Press Play on either song to listen. The songs are stored locally in the music folder, so they do not need YouTube or an internet connection once the website folder is on your device.</p>
+    </section>
+
+    <section class="section story-section" id="story">
+      <div class="section-heading">
+        <p class="eyebrow">WHERE OUR FOREVER BEGAN</p>
+        <h2>Our Little Love Story</h2>
+      </div>
+      <div class="story-card">
+        <div class="story-line">
+          <span class="story-dot">♥</span>
+          <div>
+            <p class="card-kicker">THE BEGINNING</p>
+            <h3>Mbagathi Hospital • 27 July</h3>
+            <p>One meeting became the beginning of a story neither of us wants to end.</p>
+          </div>
+        </div>
+        <div class="story-line">
+          <span class="story-dot">♥</span>
+          <div>
+            <p class="card-kicker">THE LITTLE THINGS</p>
+            <h3>Mutura, breakfast and home-cooked meals</h3>
+            <p>From sharing mutura to breakfast visits and the warmth of cooking together, our everyday moments became precious memories.</p>
+          </div>
+        </div>
+        <div class="story-line">
+          <span class="story-dot">♥</span>
+          <div>
+            <p class="card-kicker">THE PROMISE</p>
+            <h3>More memories, more laughter, forever</h3>
+            <p>Our next chapters are still waiting to be written — together.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section love-note">
+      <p class="eyebrow">A MESSAGE FROM ERIC</p>
+      <h2>To my Wanjis,</h2>
+      <p class="letter">If I had to choose again, I would still choose you. Thank you for the laughter, the little moments, the memories and the love we continue to build. May every birthday, every 27th and every new day bring us another reason to smile. I look forward to the day I get to call you my wife. I love you. ❤️</p>
+      <p class="signature">Forever yours, Eric</p>
+      <button class="primary-button" id="surpriseButton" type="button">OPEN YOUR LITTLE SURPRISE ♥</button>
+      <p class="surprise-message" id="surpriseMessage" hidden>You are my favourite person, my answered prayer and my forever. I choose you, Wanjis. ❤️</p>
+    </section>
+  </main>
+
+  <footer>
+    Made with love by Eric, for Wanjis. <span>♥</span>
+  </footer>
+</body>
+</html>
